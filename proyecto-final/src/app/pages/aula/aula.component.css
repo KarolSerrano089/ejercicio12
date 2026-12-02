@@ -1,0 +1,90 @@
+
+/* CONTENEDOR PRINCIPAL */
+:host {
+  display: block;
+  max-width: 1150px;
+  margin: 35px auto;
+  padding: 20px;
+}
+
+/* TARJETA DEL AULA */
+:host > * {
+  box-sizing: border-box;
+}
+
+/* TÍTULO */
+h2 {
+  margin: 0;
+  padding: 25px 30px;
+  background: linear-gradient(120deg, #017382, #36C3D6);
+  color: white;
+  border-radius: 14px 14px 0 0;
+  font-size: 27px;
+}
+
+/* MENÚ DE NAVEGACIÓN INTERNO */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 25px;
+  background-color: white;
+  border-bottom: 1px solid #DCEBED;
+}
+
+nav a {
+  display: inline-block;
+  padding: 11px 20px;
+  border-radius: 8px;
+  background-color: #DDF7FA;
+  color: #017382;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+/* EFECTO HOVER */
+nav a:hover {
+  background-color: #60CFDF;
+  color: #017382;
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+/* RUTA ACTIVA */
+nav a.activo {
+  background-color: #36C3D6;
+  color: white;
+}
+
+/* CONTENIDO DE LAS RUTAS HIJAS */
+router-outlet {
+  display: block;
+}
+
+/* SEPARADOR */
+hr {
+  display: none;
+}
+
+/* ADAPTACIÓN A MÓVILES */
+@media (max-width: 750px) {
+  :host {
+    margin: 15px auto;
+    padding: 12px;
+  }
+
+  h2 {
+    padding: 20px;
+    font-size: 23px;
+  }
+
+  nav {
+    padding: 15px;
+  }
+
+  nav a {
+    flex: 1;
+    text-align: center;
+  }
+}

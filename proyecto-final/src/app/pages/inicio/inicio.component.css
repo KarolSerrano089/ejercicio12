@@ -1,0 +1,113 @@
+
+:host {
+  display: block;
+  max-width: 1150px;
+  margin: 35px auto;
+  padding: 20px;
+}
+
+.bienvenida {
+  padding: 40px;
+  background: linear-gradient(120deg, #017382, #36C3D6);
+  border-radius: 16px;
+  color: white;
+}
+
+.etiqueta {
+  display: inline-block;
+  padding: 7px 13px;
+  margin-bottom: 15px;
+  background: #FFD06B;
+  color: #705000;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.bienvenida h2 {
+  color: white;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.bienvenida p {
+  max-width: 650px;
+  color: white;
+  margin-bottom: 0;
+}
+
+.secciones {
+  margin-top: 35px;
+}
+
+.secciones > h3 {
+  color: #017382;
+  margin-bottom: 20px;
+}
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.tarjeta {
+  padding: 25px;
+  border-radius: 14px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.10);
+}
+
+.tarjeta-turquesa {
+  background: #DDF7FA;
+  border-bottom: 5px solid #36C3D6;
+}
+
+.tarjeta-amarilla {
+  background: #FFF3D6;
+  border-bottom: 5px solid #FFB30E;
+}
+
+.tarjeta-coral {
+  background: #FFE3E0;
+  border-bottom: 5px solid #FF4B3C;
+}
+
+.tarjeta h3 {
+  color: #017382;
+}
+
+.tarjeta p {
+  color: #52666A;
+  min-height: 50px;
+}
+
+.tarjeta a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #017382;
+  font-weight: bold;
+}
+
+.tarjeta a:hover {
+  color: #02A6BC;
+}
+
+@media (max-width: 750px) {
+  .tarjetas {
+    grid-template-columns: 1fr;
+  }
+
+  .bienvenida {
+    padding: 25px;
+  }
+
+  .bienvenida h2 {
+    font-size: 24px;
+  }
+}

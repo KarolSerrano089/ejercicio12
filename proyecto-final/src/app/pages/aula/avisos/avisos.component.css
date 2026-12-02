@@ -1,0 +1,29 @@
+
+:host {
+  display: block;
+  padding: 25px;
+  background-color: #FFF8F6;
+  border-radius: 0 0 14px 14px;
+}
+
+/* TÍTULO */
+h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  padding: 18px 20px;
+  background-color: #FF766B;
+  color: white;
+  border-radius: 10px;
+  font-size: 23px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  :host {
+    padding: 15px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+}

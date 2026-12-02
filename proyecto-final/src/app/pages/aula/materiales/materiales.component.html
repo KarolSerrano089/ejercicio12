@@ -1,0 +1,36 @@
+<h3>Materiales disponibles</h3>
+<a [routerLink]="['/aula/materiales', 1]">Material 1</a>
+<a [routerLink]="['/aula/materiales', 7]">Material 7</a>
+<a [routerLink]="['/aula/materiales', 12]">Material 12</a>
+
+<!-- 6.4 Path y query parameters combinados -->
+<a [routerLink]="['/aula/materiales', 12]"
+   [queryParams]="{ origen: 'destacados' }">
+  Material destacado
+</a>
+
+<!-- 6.3 preserve: mantiene los parámetros de consulta actuales -->
+<a [routerLink]="['/aula/materiales', 7]"
+   queryParamsHandling="preserve">Material 7 (conserva los parámetros)</a>
+
+<hr>
+
+<!-- 6.1 Sustituir parámetros -->
+<a routerLink="/aula/materiales"
+   [queryParams]="{ orden: 'asc' }">Orden ascendente</a>
+<a routerLink="/aula/materiales"
+   [queryParams]="{ orden: 'desc' }">Orden descendente</a>
+<a routerLink="/aula/materiales"
+   [queryParams]="{ orden: 'desc', tipo: 'pdf' }">Descendente y PDF</a>
+
+<!-- 6.3 Combinar parámetros con merge -->
+<a [routerLink]="[]"
+   [queryParams]="{ tipo: 'pdf' }"
+   queryParamsHandling="merge">Solo PDF</a>
+<a [routerLink]="[]"
+   [queryParams]="{ tipo: 'video' }"
+   queryParamsHandling="merge">Solo vídeo</a>
+
+<!-- 6.2 Leer parámetros de consulta -->
+<p>Orden seleccionado: {{ orden$ | async }}</p>
+<p>Tipo seleccionado: {{ (tipo$ | async) ?? 'no indicado' }}</p>

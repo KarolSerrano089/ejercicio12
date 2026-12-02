@@ -1,0 +1,76 @@
+
+:host {
+  display: block;
+  padding: 25px;
+  background-color: #F2FAFB;
+  border-radius: 0 0 14px 14px;
+}
+
+/* TÍTULO */
+h3 {
+  color: #017382;
+  font-size: 23px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/* ENLACES GENERALES */
+a {
+  display: inline-block;
+  margin: 6px;
+  padding: 11px 17px;
+  background-color: #DDF7FA;
+  border: 1px solid #60CFDF;
+  border-radius: 8px;
+  color: #017382;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+a:hover {
+  background-color: #36C3D6;
+  color: white;
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+/* ENLACE MATERIAL DESTACADO */
+a[href*="materiales"] {
+  cursor: pointer;
+}
+
+/* INFORMACIÓN DE LOS PARÁMETROS */
+p {
+  display: inline-block;
+  min-width: 220px;
+  margin: 15px 10px 0 0;
+  padding: 15px;
+  background-color: white;
+  border-left: 5px solid #36C3D6;
+  border-radius: 8px;
+  color: #294449;
+  box-shadow: 0 2px 7px rgba(1, 115, 130, 0.08);
+}
+
+/* SEPARADOR */
+hr {
+  border: none;
+  border-top: 2px solid #DCEBED;
+  margin: 25px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  :host {
+    padding: 15px;
+  }
+
+  a {
+    display: block;
+    text-align: center;
+  }
+
+  p {
+    display: block;
+  }
+}
